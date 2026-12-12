@@ -2,7 +2,7 @@ module go.datum.net/looking-glass
 
 go 1.26.4
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/go-logr/logr v1.4.4
